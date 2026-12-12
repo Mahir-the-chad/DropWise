@@ -1,0 +1,6 @@
+{
+  "name": "DropWise — Universal High School, Ghatkopar",
+  "description": "Mobile-first campus water conservation and QR leak reporting PWA for Universal High School, Ghatkopar (Mumbai).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
